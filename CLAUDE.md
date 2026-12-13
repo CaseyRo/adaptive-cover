@@ -39,5 +39,5 @@ Versions: `manifest.json` `version` is the release version; keep
 
 OpenSpec (`openspec/`, schema `spec-driven`). Long-lived specs live in
 `openspec/specs/`; completed changes in `openspec/changes/archive/`. The
-`/opsx:*` commands and `openspec-*` skills are installed at user scope, not in
+The `openspec-*` skills (`/openspec-propose`, `/openspec-apply-change`, `/openspec-archive-change`, ...) are installed at user scope, not in
 this repo.
